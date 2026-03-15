@@ -1,0 +1,10 @@
+id
+user_id
+filename
+url
+mime_type
+size
+alt_text
+description
+created_at
+updated_at

@@ -1,0 +1,7 @@
+id
+uuid
+connection
+queue
+payload
+exception
+failed_at

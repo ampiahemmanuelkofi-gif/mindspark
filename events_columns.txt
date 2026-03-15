@@ -1,0 +1,11 @@
+id
+title
+description
+location
+start_time
+end_time
+is_virtual
+external_link
+status
+created_at
+updated_at

@@ -1,0 +1,14 @@
+id
+user_id
+course_id
+price_paid
+payment_method
+transaction_id
+status
+progress_percentage
+has_certificate
+date_started
+date_completed
+expiry_date
+created_at
+updated_at

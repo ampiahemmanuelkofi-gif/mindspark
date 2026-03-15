@@ -1,0 +1,16 @@
+id
+course_id
+module_id
+title
+slug
+description
+video_url
+duration_minutes
+order
+downloadable_resources
+transcript
+has_quiz
+quiz_data
+status
+created_at
+updated_at

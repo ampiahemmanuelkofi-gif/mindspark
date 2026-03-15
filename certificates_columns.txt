@@ -1,0 +1,12 @@
+id
+user_id
+enrollment_id
+course_id
+certificate_number
+pdf_url
+qr_code
+issued_at
+expires_at
+is_verified
+created_at
+updated_at

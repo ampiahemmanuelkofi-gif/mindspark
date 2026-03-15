@@ -1,0 +1,9 @@
+id
+title
+subtitle
+background_image
+cta_text
+cta_link
+active
+created_at
+updated_at

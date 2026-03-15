@@ -1,0 +1,148 @@
+/* Certificate A4 Landscape Layout */
+.cert-page {
+    width: 1123px; /* ~ A4 landscape at 96dpi */
+    height: 794px;
+    padding: 40px 60px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    background: #fdfcf8;
+    position: relative;
+    font-family: "Times New Roman", "Georgia", serif;
+}
+
+.cert-border {
+    position: absolute;
+    inset: 18px;
+    border: 6px double #c9a13b;
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.cert-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.cert-header-logo img {
+    max-height: 70px;
+    margin-bottom: 10px;
+}
+
+.cert-title {
+    font-size: 34px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #2d2d2d;
+    margin-bottom: 8px;
+}
+
+.cert-subtitle {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.cert-presented-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.cert-student-name {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #1d1d1d;
+    margin-bottom: 8px;
+}
+
+.cert-completion-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.cert-course-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.cert-issued-date {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.cert-bottom-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+.cert-signature-block {
+    width: 32%;
+    text-align: left;
+}
+
+.cert-signature-line {
+    border-top: 1px solid #999;
+    margin-bottom: 4px;
+    width: 75%;
+}
+
+.cert-signature-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #777;
+}
+
+.cert-signature-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cert-code-block {
+    width: 36%;
+    text-align: center;
+    font-size: 11px;
+    color: #555;
+}
+
+.cert-code {
+    font-weight: 600;
+}
+
+.cert-qr {
+    margin-top: 6px;
+}
+
+/* Light background pattern */
+.cert-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 0 0, rgba(201,161,59,0.08), transparent 60%),
+                      radial-gradient(circle at 100% 100%, rgba(201,161,59,0.06), transparent 60%);
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 1200px) {
+    .cert-page {
+        width: 100%;
+        height: auto;
+    }
+}
+

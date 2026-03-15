@@ -1,0 +1,8 @@
+id
+title
+image_url
+description
+featured
+is_active
+created_at
+updated_at

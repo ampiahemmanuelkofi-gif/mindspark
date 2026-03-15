@@ -1,0 +1,2 @@
+post_id
+category_id

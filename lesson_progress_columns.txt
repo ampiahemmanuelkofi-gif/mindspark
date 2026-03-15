@@ -1,0 +1,11 @@
+id
+user_id
+lesson_id
+completed
+watch_time_seconds
+watch_percentage
+quiz_answers
+quiz_passed
+completed_at
+created_at
+updated_at

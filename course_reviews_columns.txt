@@ -1,0 +1,9 @@
+id
+user_id
+course_id
+rating
+review
+verified_purchase
+helpful_count
+created_at
+updated_at
